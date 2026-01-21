@@ -29,7 +29,7 @@ stale helps you keep track of outdated dependencies across all your repositories
 
 ## Pages
 
-- [Installation](Installation.md) - Docker and source installation
-- [Configuration](Configuration.md) - Environment variables and source setup
-- [API Reference](API-Reference.md) - REST API documentation
-- [Development](Development.md) - Contributing and development guide
+- [Installation](https://github.com/amazingkj/stale/wiki/Installation) - Docker and source installation
+- [Configuration](https://github.com/amazingkj/stale/wiki/Configuration) - Environment variables and source setup
+- [API Reference](https://github.com/amazingkj/stale/wiki/API-Reference) - REST API documentation
+- [Development](https://github.com/amazingkj/stale/wiki/Development) - Contributing and development guide
